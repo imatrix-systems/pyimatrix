@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 (unreleased)
+## 0.2.0 (2026-11-28)
 
 - Spec 856: `Channel.visible`, `Channel.position`, `Channel.virtual` and `Channel.decimals` (iMatrix
   sensor order, visibility and virtual sensors). `Device.config_version` and
